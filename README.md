@@ -13,6 +13,7 @@ A public archive of clean, compilation-ready Expert Advisors and TradingView str
 | :--- | :--- | :--- |
 | **Grow Range Breakout Lite** — Intraday range breakout with session filtering and clean risk rules | MT5, TradingView | [Open folder →](./Grow-Range-Breakout-Lite) |
 | **DualRegimePA_GrowAlgo** — Prais Acion | MT5, TradingView | [Open folder >](./Dual-Regime-PA) |
+| **Range Volume Breakout_GrowAlgo** — Flat Indicator | MT5, TradingView | [Open folder >](./Range-Volume-Breakout_GrowAlgo) |
 ---
 
 ## How These Scripts Are Built
