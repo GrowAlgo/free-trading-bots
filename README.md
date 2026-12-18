@@ -3,7 +3,7 @@
 A public archive of clean, compilation-ready Expert Advisors and TradingView strategies built with **Grow Algo**. Every script is structured before coding and tested for zero compile errors.
 
 * **Build your own EA or Pine Script strategy:** [@growalgobot](https://t.me/growalgobot) (Telegram)
-* **Weekly free releases & updates:** [@growalgo_news](https://t.me/growalgo_news) (Telegram Channel)
+* **Weekly free releases & updates:** [@growalgo_freebot](https://t.me/growalgo_freebot) (Telegram Channel)
 
 ---
 
