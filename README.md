@@ -13,7 +13,7 @@ A public archive of clean, compilation-ready Expert Advisors and TradingView str
 | :--- | :--- | :--- |
 | **Grow Range Breakout Lite** — Intraday range breakout with session filtering and clean risk rules | MT5, TradingView | [Open folder →](./Grow-Range-Breakout-Lite) |
 | **DualRegimePA_GrowAlgo** — Dual-regime Price Action strategy adapting to trend and range conditions | MT5, TradingView | [Open folder →](./Dual-Regime-PA) |
-| **Range Volume Breakout_GrowAlgo** — Range & volume breakout strategy with flat-market filtering | MT5, TradingView | [Open folder →](./Range-Volume-Breakout_GrowAlgo) |
+| **Range Volume Breakout_GrowAlgo** — Consolidation, Volume Profile (POC) & breakout/fakeout indicator with Fibonacci targets | MT5, TradingView | [Open folder →](./Range-Volume-Breakout_GrowAlgo) |
 | **SMCFVGSweep_GrowAlgo** — Multi-timeframe Smart Money (SMC) strategy with HTF BOS/CHoCH, dynamic FVG mitigation, liquidity sweeps, Killzones & 1-to-1 MT5/TV logic | MT5, TradingView | [Open folder →](./SMCFVGSweep_GrowAlgo) |
 ---
 
